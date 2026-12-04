@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    text-align: center;
+    margin: 50px;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    display: inline-block;
+}
+
+input, button {
+    padding: 10px;
+    margin: 10px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #ffcc00;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e6b800;
+}
+
+#result {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.source {
+    color: grey;
+    font-style: italic;
+}
